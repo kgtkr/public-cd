@@ -35,7 +35,7 @@ spec:
         seccompProfile:
           type: RuntimeDefault
       containers:
-        - image: ghcr.io/kgtkr/anontown-server:20260612120724975-bdeac8a
+        - image: ghcr.io/kgtkr/anontown-server:20260906090735412-b6e1b18
           name: server
           securityContext:
             allowPrivilegeEscalation: false
