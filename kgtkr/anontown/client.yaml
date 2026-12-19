@@ -32,7 +32,7 @@ spec:
         seccompProfile:
           type: RuntimeDefault
       containers:
-        - image: ghcr.io/kgtkr/anontown-client:20260612120719229-17dc877
+        - image: ghcr.io/kgtkr/anontown-client:20260906090551950-99beb68
           name: client
           securityContext:
             readOnlyRootFilesystem: true
